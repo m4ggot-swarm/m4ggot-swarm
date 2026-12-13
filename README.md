@@ -16,3 +16,5 @@
 𝑀𝑜𝓇𝑒 𝑜𝓃 𝓈𝓉𝓇𝒶𝓌𝓅𝒶𝑔𝑒! ^_^
 
 ⏔⏔⏔ ꒰ ᧔🪐᧓ ꒱ ⏔⏔⏔
+
+https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSzerLLPYjqtzCxPHoR100PCI9TKZBqziBtJnD89o5CjQ&s=10
